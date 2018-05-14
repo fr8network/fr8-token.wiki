@@ -1,7 +1,8 @@
 # How to interact with the contract
 
 ### Part I: How to deploy on Rinkeby
-Keep these args in clipboard: `3500,12000,6,18504502,49504020,400`
+1. Keep these args in clipboard: `3500,12000,6,18504502,49504020,400`  
+2. Get the gist code https://gist.github.com/lingqingmeng/40749d6a196d9895ca3612fb2d15df5d and put it in remix.
 
 
 ### Part II: How to confirm
