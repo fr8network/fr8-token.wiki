@@ -1,7 +1,13 @@
 # How to interact with the contract
 
-### Part I: How to deploy on Rinkeby
-1. Keep these args in clipboard: `3500,12000,6,18504502,49504020,400`  
+
+
+## Part I: How to deploy on Rinkeby
+### Either use the Truffle with Infura and Metamask
+`truffle migrate --compile-all --network development --reset`  
+
+### Remix  
+1. Keep these args in clipboard: `3500,12000,6,18504502,49504020,400`. Select ShipmentContract on the dropdown after you compile, paste the args and create a new one.   
 2. Get the gist code https://gist.github.com/lingqingmeng/40749d6a196d9895ca3612fb2d15df5d and put it in remix.
 3. [Full Image Link](https://i.imgur.com/0fN19dZ.png)
 ![preview](https://i.imgur.com/0fN19dZ.png)
