@@ -4,7 +4,7 @@
 
 ## Part I: How to deploy on Rinkeby
 ### Either use the Truffle with Infura and Metamask
-`truffle migrate --compile-all --network development --reset`  
+`truffle migrate --compile-all --network rinkeby --reset`  
 
 ### Remix  
 1. Keep these args in clipboard: `3500,12000,6,18504502,49504020,400`. Select ShipmentContract on the dropdown after you compile, paste the args and create a new one.   
