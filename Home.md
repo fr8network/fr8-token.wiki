@@ -12,7 +12,16 @@
 3. [Full Image Link](https://i.imgur.com/0fN19dZ.png)
 ![preview](https://i.imgur.com/0fN19dZ.png)
 
-### Part II: How to confirm
+## Part II: How to confirm
+
+### Sandboxing or testing/debugging yourself
+Run this code  
+`const confirmed =  await confirmNext(shipment,owner);`
+
+This will sign a write tx to the blockchain. It also listens to when the value has changed in the form of an event. The event handling code is below. We're able to keep it all within the async/await pattern, so no need for extra overhead for event listeners in react.   
+
+### As Javascript
+
 ```
 async function confirmNext(shipment,owner) {
   return shipment.increment({from:owner}).then(res => {
